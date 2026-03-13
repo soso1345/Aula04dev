@@ -1,0 +1,43 @@
+body {
+    background-color: aqua;
+    li ul {
+display: none;
+position: absolute;
+background: #160202;
+li:hover ul {
+display: block;
+}
+
+}
+
+ul {
+list-style: none;
+padding: 0;
+margin: 0;
+background: #2768b3;
+display: flex;
+}
+li {
+position: relative;
+}
+a {
+color: white;
+text-decoration: none;
+padding: 15px 20px;
+display: block;
+}
+a:hover {
+background: #4543b6;
+}
+li ul {
+display: none;
+position: absolute;
+background: #444;
+flex-direction: column;
+}
+
+li:hover ul {
+display: block;
+}
+
+}
